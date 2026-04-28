@@ -1,0 +1,13 @@
+{
+  "name": "guardian-sign-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agente Frida para firmar con com.component.secure.H.d(String)",
+  "main": "agent.js",
+  "scripts": {
+    "build": "frida-compile agent.js -o ../_agent.js -S"
+  },
+  "dependencies": {
+    "frida-java-bridge": "^7.0.13"
+  }
+}
